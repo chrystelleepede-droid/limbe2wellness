@@ -67,8 +67,8 @@ export const S12Synthese: React.FC = () => {
             }}
           >
             LIMBE 2 WELLNESS allie emplacement rare, positionnement premium et revenus locatifs
-            diversifiés. Le gros œuvre est engagé ; le financement sollicité permet d&apos;achever
-            structure, finitions et ameublement pour une livraison en juin 2027.
+            diversifiés. Le prêt sollicité sert exclusivement à achever le gros œuvre ; finitions
+            et ameublement suivront en fonds propres, pour une livraison en juin 2027.
           </div>
         </Rise>
         <Rise delay={60}>

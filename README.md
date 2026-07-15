@@ -13,7 +13,8 @@ Vidéo animée de 90 secondes destinée au dossier de financement bancaire du pr
 6. **L'emplacement** — vue dégagée sur la mer (photo prise depuis la dalle)
 7. **État du chantier** — extraits vidéo des travaux en cours (mai 2026)
 8. **Calendrier** — échéancier jusqu'à la livraison en juin 2027
-9. **Financement** — apport 85 000 € (≈ 56 M FCFA), prêt sollicité 35 M FCFA, coût total ≈ 91 M FCFA
+9. **Financement** — apport 85 000 € (≈ 56 M FCFA), prêt sollicité 35 M FCFA (gros œuvre
+   uniquement ; finitions et ameublement en fonds propres)
 10. **Rentabilité** — 1,5 M FCFA / unité / mois, potentiel 10,5 M FCFA / mois
 11. **Revenus complémentaires** — parking, shop-café, petit-déjeuner & piscine
 12. **Synthèse** — récapitulatif et appel à la décision

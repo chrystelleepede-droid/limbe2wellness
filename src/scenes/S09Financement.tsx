@@ -43,17 +43,17 @@ const ITEMS = [
     prefix: '',
     unit: ' M',
     unitLine: 'FCFA',
-    sub: 'Solde du gros œuvre, finitions et ameublement',
+    sub: 'Achèvement du gros œuvre uniquement',
     accent: COLORS.gold,
     highlight: true,
   },
   {
-    label: 'Coût total du projet',
+    label: 'Coût engagé (apport + prêt)',
     value: 91,
     prefix: '≈ ',
     unit: ' M',
     unitLine: 'FCFA (≈ 139 000 €)',
-    sub: 'Investissement cumulé jusqu’à la livraison',
+    sub: 'Hors finitions et ameublement, financés en fonds propres complémentaires',
     accent: COLORS.tealLight,
   },
 ];
@@ -102,8 +102,28 @@ export const S09Financement: React.FC = () => {
             </Rise>
           ))}
         </div>
-        <Rise delay={110}>
-          <div style={{color: COLORS.muted, fontSize: 22, marginTop: 50}}>
+        <Rise delay={100}>
+          <div
+            style={{
+              marginTop: 55,
+              padding: '28px 40px',
+              borderRadius: 18,
+              background: 'rgba(212,169,78,0.10)',
+              border: `1px solid rgba(212,169,78,0.5)`,
+              color: '#e9dfc8',
+              fontSize: 28,
+              lineHeight: 1.45,
+              maxWidth: 1620,
+            }}
+          >
+            Le prêt couvre <b style={{color: COLORS.gold}}>exclusivement le gros œuvre</b>. Les
+            finitions et l&apos;ameublement seront financés en{' '}
+            <b style={{color: COLORS.gold}}>apport personnel</b>, comme le terrain et la structure
+            déjà réalisés.
+          </div>
+        </Rise>
+        <Rise delay={118}>
+          <div style={{color: COLORS.muted, fontSize: 22, marginTop: 28}}>
             Montants indicatifs à confirmer avec le devis détaillé de l&apos;entreprise en charge
             des travaux.
           </div>

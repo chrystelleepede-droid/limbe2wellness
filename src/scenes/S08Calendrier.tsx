@@ -9,10 +9,31 @@ import {
 import {COLORS} from '../theme';
 import {Rise, SceneBackground, SectionHeader} from '../components/common';
 
-const STEPS = [
-  {title: 'Gros œuvre — en cours', text: 'Structure des 2 étages, dalles et élévations', now: true},
-  {title: 'Second œuvre & finitions', text: 'Façade, menuiseries, installation jacuzzi & hammam'},
-  {title: 'Ameublement', text: 'Équipement complet des 7 unités meublées'},
+type Step = {
+  title: string;
+  text: string;
+  now?: boolean;
+  final?: boolean;
+  finance?: string;
+};
+
+const STEPS: Step[] = [
+  {
+    title: 'Gros œuvre — en cours',
+    text: 'Structure des 2 étages, dalles et élévations',
+    now: true,
+    finance: 'Achevé grâce au prêt',
+  },
+  {
+    title: 'Second œuvre & finitions',
+    text: 'Façade, menuiseries, installation jacuzzi & hammam',
+    finance: 'Fonds propres',
+  },
+  {
+    title: 'Ameublement',
+    text: 'Équipement complet des 7 unités meublées',
+    finance: 'Fonds propres',
+  },
   {title: 'Juin 2027', text: 'Livraison & mise en exploitation', final: true},
 ];
 
@@ -86,23 +107,44 @@ export const S08Calendrier: React.FC = () => {
                       {s.title}
                     </div>
                     <div style={{color: COLORS.muted, fontSize: 26, lineHeight: 1.45}}>{s.text}</div>
-                    {s.now ? (
-                      <div
-                        style={{
-                          display: 'inline-block',
-                          marginTop: 20,
-                          padding: '8px 20px',
-                          borderRadius: 30,
-                          background: 'rgba(14,124,123,0.25)',
-                          border: `1px solid ${COLORS.tealLight}`,
-                          color: COLORS.tealLight,
-                          fontSize: 22,
-                          fontWeight: 600,
-                        }}
-                      >
-                        EN COURS
-                      </div>
-                    ) : null}
+                    <div style={{display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 20}}>
+                      {s.now ? (
+                        <div
+                          style={{
+                            padding: '8px 20px',
+                            borderRadius: 30,
+                            background: 'rgba(14,124,123,0.25)',
+                            border: `1px solid ${COLORS.tealLight}`,
+                            color: COLORS.tealLight,
+                            fontSize: 22,
+                            fontWeight: 600,
+                          }}
+                        >
+                          EN COURS
+                        </div>
+                      ) : null}
+                      {s.finance ? (
+                        <div
+                          style={{
+                            padding: '8px 20px',
+                            borderRadius: 30,
+                            background:
+                              s.finance === 'Fonds propres'
+                                ? 'rgba(255,255,255,0.08)'
+                                : 'rgba(212,169,78,0.18)',
+                            border: `1px solid ${
+                              s.finance === 'Fonds propres' ? 'rgba(255,255,255,0.35)' : COLORS.gold
+                            }`,
+                            color:
+                              s.finance === 'Fonds propres' ? '#c3d3de' : COLORS.goldLight,
+                            fontSize: 22,
+                            fontWeight: 600,
+                          }}
+                        >
+                          {s.finance}
+                        </div>
+                      ) : null}
+                    </div>
                   </div>
                 </div>
               </Rise>
