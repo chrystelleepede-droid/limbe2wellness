@@ -1,0 +1,22 @@
+{
+  "name": "limbe2wellness-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vidéo de présentation animée du projet LIMBE 2 WELLNESS (Remotion)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Limbe2Wellness out/limbe2-wellness.mp4",
+    "still": "remotion still Limbe2Wellness"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.489",
+    "@remotion/transitions": "4.0.489",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.489"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.8.2"
+  }
+}
