@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Composition, Sequence, continueRender, delayRender} from 'remotion';
 import {FPS, SCENES, TOTAL_FRAMES, loadFonts} from './theme';
+import {BuildingIllustration} from './components/BuildingIllustration';
 import {ProgressBar, SceneFade} from './components/common';
 import {S01Titre} from './scenes/S01Titre';
 import {S02Concept} from './scenes/S02Concept';
@@ -58,15 +59,40 @@ const Main: React.FC = () => {
   );
 };
 
+// Planche fixe de l'illustration du bâtiment (export PNG pour le dossier)
+const BatimentStill: React.FC = () => {
+  const [handle] = React.useState(() => delayRender('Chargement des polices'));
+  React.useEffect(() => {
+    Promise.all(loadFonts())
+      .then(() => continueRender(handle))
+      .catch(() => continueRender(handle));
+  }, [handle]);
+  return (
+    <AbsoluteFill style={{background: '#eef6fa'}}>
+      <BuildingIllustration highlight="none" showLabels animated={false} />
+    </AbsoluteFill>
+  );
+};
+
 export const RemotionRoot: React.FC = () => {
   return (
-    <Composition
-      id="Limbe2Wellness"
-      component={Main}
-      durationInFrames={TOTAL_FRAMES}
-      fps={FPS}
-      width={1920}
-      height={1080}
-    />
+    <>
+      <Composition
+        id="Limbe2Wellness"
+        component={Main}
+        durationInFrames={TOTAL_FRAMES}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+      <Composition
+        id="Batiment"
+        component={BatimentStill}
+        durationInFrames={1}
+        fps={FPS}
+        width={1650}
+        height={1080}
+      />
+    </>
   );
 };

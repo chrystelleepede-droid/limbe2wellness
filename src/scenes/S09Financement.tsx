@@ -30,23 +30,29 @@ const Counter: React.FC<{target: number; delay: number; prefix?: string}> = ({
 const ITEMS = [
   {
     label: 'Apport déjà investi',
-    value: 85,
-    prefix: '≈ ',
-    sub: 'Terrain, fondations et structure réalisés à ce jour',
+    value: 85000,
+    prefix: '',
+    unit: ' €',
+    unitLine: '≈ 56 M FCFA',
+    sub: 'Terrain, fondations et structure réalisés à ce jour, sur fonds propres',
     accent: COLORS.teal,
   },
   {
     label: 'Prêt sollicité',
     value: 35,
     prefix: '',
+    unit: ' M',
+    unitLine: 'FCFA',
     sub: 'Solde du gros œuvre, finitions et ameublement',
     accent: COLORS.gold,
     highlight: true,
   },
   {
     label: 'Coût total du projet',
-    value: 120,
+    value: 91,
     prefix: '≈ ',
+    unit: ' M',
+    unitLine: 'FCFA (≈ 139 000 €)',
     sub: 'Investissement cumulé jusqu’à la livraison',
     accent: COLORS.tealLight,
   },
@@ -82,12 +88,12 @@ export const S09Financement: React.FC = () => {
                 >
                   {it.label}
                 </div>
-                <div style={{color: COLORS.white, fontSize: 88, fontWeight: 700, lineHeight: 1}}>
+                <div style={{color: COLORS.white, fontSize: 78, fontWeight: 700, lineHeight: 1}}>
                   <Counter target={it.value} delay={45 + i * 20} prefix={it.prefix} />
-                  <span style={{fontSize: 44, color: it.accent, fontWeight: 700}}> M</span>
+                  <span style={{fontSize: 44, color: it.accent, fontWeight: 700}}>{it.unit}</span>
                 </div>
                 <div style={{color: it.accent, fontSize: 30, fontWeight: 600, marginTop: 8}}>
-                  FCFA
+                  {it.unitLine}
                 </div>
                 <div style={{color: COLORS.muted, fontSize: 26, marginTop: 26, lineHeight: 1.45}}>
                   {it.sub}

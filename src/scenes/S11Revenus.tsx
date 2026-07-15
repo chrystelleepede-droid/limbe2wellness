@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {COLORS} from '../theme';
+import {BuildingIllustration} from '../components/BuildingIllustration';
 import {Rise, SceneBackground, SectionHeader} from '../components/common';
 
 const SERVICES = [
@@ -17,38 +18,62 @@ const SERVICES = [
   {
     icon: '🌊',
     title: 'Petit-déjeuner & piscine',
-    text: 'Piscine extérieure 6 × 4 m accessible aux résidents et clients du shop-café, en supplément du loyer de base.',
+    text: 'Piscine extérieure 6 × 4 m accessible aux résidents et clients du shop-café, en supplément du loyer.',
   },
 ];
 
 export const S11Revenus: React.FC = () => {
   return (
     <SceneBackground>
-      <AbsoluteFill style={{padding: '90px 130px'}}>
+      <AbsoluteFill style={{padding: '80px 110px'}}>
         <SectionHeader
           kicker="Revenus complémentaires"
           title="Des services qui renforcent le modèle"
         />
-        <div style={{display: 'flex', gap: 50, marginTop: 80}}>
-          {SERVICES.map((s, i) => (
-            <Rise key={s.title} delay={30 + i * 16} style={{flex: 1}}>
-              <div
-                style={{
-                  background: 'rgba(255,255,255,0.05)',
-                  border: '1px solid rgba(255,255,255,0.12)',
-                  borderRadius: 24,
-                  padding: '46px 44px',
-                  minHeight: 360,
-                }}
-              >
-                <div style={{fontSize: 64, marginBottom: 30}}>{s.icon}</div>
-                <div style={{color: COLORS.white, fontSize: 38, fontWeight: 700, marginBottom: 18}}>
-                  {s.title}
+        <div style={{display: 'flex', gap: 70, marginTop: 45, alignItems: 'center'}}>
+          <Rise delay={18} style={{flex: '0 0 880px'}}>
+            <div
+              style={{
+                width: 880,
+                height: 580,
+                borderRadius: 24,
+                overflow: 'hidden',
+                border: '1px solid rgba(255,255,255,0.25)',
+                boxShadow: '0 30px 80px rgba(0,0,0,0.5)',
+              }}
+            >
+              <BuildingIllustration highlight="rdc" showLabels={false} animated={false} />
+            </div>
+          </Rise>
+          <div style={{display: 'flex', flexDirection: 'column', gap: 30, flex: 1}}>
+            {SERVICES.map((s, i) => (
+              <Rise key={s.title} delay={30 + i * 16}>
+                <div
+                  style={{
+                    background: 'rgba(255,255,255,0.05)',
+                    border: '1px solid rgba(255,255,255,0.12)',
+                    borderRadius: 20,
+                    padding: '28px 34px',
+                    display: 'flex',
+                    gap: 28,
+                    alignItems: 'center',
+                  }}
+                >
+                  <div style={{fontSize: 52}}>{s.icon}</div>
+                  <div>
+                    <div
+                      style={{color: COLORS.white, fontSize: 32, fontWeight: 700, marginBottom: 8}}
+                    >
+                      {s.title}
+                    </div>
+                    <div style={{color: COLORS.muted, fontSize: 24, lineHeight: 1.45}}>
+                      {s.text}
+                    </div>
+                  </div>
                 </div>
-                <div style={{color: COLORS.muted, fontSize: 27, lineHeight: 1.5}}>{s.text}</div>
-              </div>
-            </Rise>
-          ))}
+              </Rise>
+            ))}
+          </div>
         </div>
       </AbsoluteFill>
     </SceneBackground>
