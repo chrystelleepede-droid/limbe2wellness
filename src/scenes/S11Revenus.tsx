@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {COLORS} from '../theme';
-import {BuildingIllustration} from '../components/BuildingIllustration';
+import {MaquetteFront} from '../components/MaquetteFront';
 import {Rise, SceneBackground, SectionHeader} from '../components/common';
 
 const SERVICES = [
@@ -42,7 +42,7 @@ export const S11Revenus: React.FC = () => {
                 boxShadow: '0 30px 80px rgba(0,0,0,0.5)',
               }}
             >
-              <BuildingIllustration highlight="rdc" showLabels={false} animated={false} />
+              <MaquetteFront highlight="rdc" />
             </div>
           </Rise>
           <div style={{display: 'flex', flexDirection: 'column', gap: 30, flex: 1}}>

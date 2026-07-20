@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {COLORS} from '../theme';
-import {BuildingIllustration} from '../components/BuildingIllustration';
+import {MaquetteFront} from '../components/MaquetteFront';
 import {Rise, SceneBackground, SectionHeader} from '../components/common';
 
 const APPARTS = [
@@ -34,7 +34,7 @@ export const S04Etage1: React.FC = () => {
                 boxShadow: '0 30px 80px rgba(0,0,0,0.5)',
               }}
             >
-              <BuildingIllustration highlight="r1" showLabels delayBase={0} animated={false} />
+              <MaquetteFront highlight="r1" />
             </div>
           </Rise>
           <div style={{display: 'flex', flexDirection: 'column', gap: 44, flex: 1}}>

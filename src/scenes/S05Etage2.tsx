@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, OffthreadVideo, staticFile} from 'remotion';
 import {COLORS} from '../theme';
-import {BuildingIllustration} from '../components/BuildingIllustration';
+import {MaquetteFront} from '../components/MaquetteFront';
 import {
   PortraitVideoCard,
   SceneBackground,
@@ -40,7 +40,7 @@ export const S05Etage2: React.FC = () => {
             boxShadow: '0 20px 50px rgba(0,0,0,0.45)',
           }}
         >
-          <BuildingIllustration highlight="r2" showLabels={false} animated={false} />
+          <MaquetteFront highlight="r2" />
         </div>
         <div
           style={{

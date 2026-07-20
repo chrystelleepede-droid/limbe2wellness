@@ -35,10 +35,11 @@ export const loadFonts = () => {
 
 export const FPS = 30;
 
-// Durées des 12 scènes (en frames, total = 2700 = 90 s)
+// Durées des 13 scènes (en frames, total = 2910 = 97 s)
 export const SCENES = {
   titre: 180,
   concept: 240,
+  positionnement: 210,
   maquette: 270,
   etage1: 195,
   etage2: 300,

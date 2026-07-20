@@ -5,6 +5,7 @@ import {BuildingIllustration} from './components/BuildingIllustration';
 import {ProgressBar, SceneFade} from './components/common';
 import {S01Titre} from './scenes/S01Titre';
 import {S02Concept} from './scenes/S02Concept';
+import {S02bPositionnement} from './scenes/S02bPositionnement';
 import {S03Maquette} from './scenes/S03Maquette';
 import {S04Etage1} from './scenes/S04Etage1';
 import {S05Etage2} from './scenes/S05Etage2';
@@ -19,6 +20,7 @@ import {S12Synthese} from './scenes/S12Synthese';
 const ORDER: Array<[keyof typeof SCENES, React.FC]> = [
   ['titre', S01Titre],
   ['concept', S02Concept],
+  ['positionnement', S02bPositionnement],
   ['maquette', S03Maquette],
   ['etage1', S04Etage1],
   ['etage2', S05Etage2],
