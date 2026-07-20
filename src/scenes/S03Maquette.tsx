@@ -1,25 +1,27 @@
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
-import {COLORS} from '../theme';
-import {BuildingIllustration} from '../components/BuildingIllustration';
+import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {COLORS, SCENES} from '../theme';
 import {Rise, SceneBackground, SectionHeader} from '../components/common';
 
 const POINTS = [
-  ['RDC', 'Parking sécurisé, shop-café et piscine extérieure 6 × 4 m'],
+  ['RDC', 'Parking sécurisé, shop-restaurant avec bar 7j/7 et piscine extérieure 6 × 4 m'],
   ['R+1', 'Appartement 3 chambres + appartement 2 chambres, meublés'],
   ['R+2', '2 studios & 3 chambres — jacuzzi, écran et hammam dans chaque unité'],
 ];
 
 export const S03Maquette: React.FC = () => {
+  const frame = useCurrentFrame();
+  const zoom = interpolate(frame, [0, SCENES.maquette], [1.02, 1.12]);
+
   return (
     <SceneBackground>
       <AbsoluteFill style={{padding: '70px 110px'}}>
         <SectionHeader
           kicker="Maquette du bâtiment"
-          title="Perspective du projet fini — trois niveaux, un usage mixte"
+          title="Maquette 3D du projet — un usage mixte sur trois niveaux"
         />
         <div style={{display: 'flex', gap: 60, marginTop: 40, alignItems: 'center'}}>
-          {/* Planche d'illustration façon dossier promoteur */}
+          {/* Maquette 3D fournie par le porteur du projet */}
           <Rise delay={18} style={{flex: '0 0 1050px'}}>
             <div
               style={{
@@ -32,7 +34,15 @@ export const S03Maquette: React.FC = () => {
                 position: 'relative',
               }}
             >
-              <BuildingIllustration highlight="none" showLabels delayBase={20} />
+              <Img
+                src={staticFile('maquette-3d.png')}
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  objectFit: 'cover',
+                  transform: `scale(${zoom})`,
+                }}
+              />
               <div
                 style={{
                   position: 'absolute',
@@ -43,7 +53,7 @@ export const S03Maquette: React.FC = () => {
                   fontWeight: 500,
                 }}
               >
-                Illustration du projet fini — non contractuelle
+                Maquette 3D — non contractuelle
               </div>
             </div>
           </Rise>

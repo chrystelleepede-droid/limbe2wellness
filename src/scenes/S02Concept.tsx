@@ -14,7 +14,7 @@ const PILLARS = [
     icon: '⬡',
     tag: 'Revenus diversifiés',
     title: 'Location + services',
-    text: 'Loyers meublés, petit-déjeuner, piscine, parking et shop-café au rez-de-chaussée.',
+    text: 'Loyers meublés, petit-déjeuner, piscine, parking et shop-restaurant avec bar au rez-de-chaussée.',
   },
   {
     icon: '☀',

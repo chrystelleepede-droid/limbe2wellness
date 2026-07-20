@@ -242,7 +242,7 @@ export const BuildingIllustration: React.FC<{
       </g>
 
       {/* ————— Façade avant ————— */}
-      {/* RDC : parking + shop-café */}
+      {/* RDC : parking + shop-restaurant */}
       <g style={riseStyle(4, 26, dim('rdc'))}>
         <rect x={BX - 12} y={RDC_Y} width={BW + 24} height={RDC_H} fill="url(#parkInterior)" />
         {car(BX + 40, '#3f6f8f')}
@@ -265,7 +265,7 @@ export const BuildingIllustration: React.FC<{
             />
           </g>
         ))}
-        {/* Shop-café */}
+        {/* Shop-restaurant */}
         <rect x={BX + BW * 0.58} y={RDC_Y} width={BW * 0.42 + 12} height={RDC_H} fill="url(#wallFront)" />
         <rect
           x={BX + BW * 0.62}
@@ -300,12 +300,12 @@ export const BuildingIllustration: React.FC<{
           x={BX + BW * 0.79}
           y={RDC_Y + 13}
           textAnchor="middle"
-          fontSize={22}
+          fontSize={19}
           fontWeight={700}
           fill="#0b2237"
           fontFamily="Poppins, sans-serif"
         >
-          SHOP-CAFÉ
+          SHOP-RESTAURANT
         </text>
         {/* buissons le long de la façade */}
         {[615, 648, 950, 985].map((x, i) => (

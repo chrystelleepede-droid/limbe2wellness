@@ -8,17 +8,17 @@ const SERVICES = [
   {
     icon: '🅿',
     title: 'Parking',
-    text: 'Stationnement sécurisé au rez-de-chaussée pour résidents et clientèle du café.',
+    text: 'Stationnement sécurisé au rez-de-chaussée pour résidents et clientèle du shop-restaurant.',
   },
   {
     icon: '☕',
-    title: 'Shop-café',
-    text: 'Petit commerce de proximité générant un revenu locatif ou d’exploitation additionnel.',
+    title: 'Shop-restaurant & bar',
+    text: 'Machine à café expresso et croissants chauds, pizza et repas chauds à midi, bar ouvert 7j/7 — ouvert aux résidents comme au public.',
   },
   {
     icon: '🌊',
     title: 'Petit-déjeuner & piscine',
-    text: 'Piscine extérieure 6 × 4 m accessible aux résidents et clients du shop-café, en supplément du loyer.',
+    text: 'Piscine extérieure 6 × 4 m accessible aux résidents et clients du shop-restaurant, en supplément du loyer.',
   },
 ];
 
